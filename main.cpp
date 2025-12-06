@@ -18,11 +18,18 @@ vector<string> ReadStrochka(const string& filename){
     }
 
     string line;
+    int totalLines = 0;
+
     while (getline(inputFile, line)) {
-        strochka.push_back(line);
+        totalLines++;
+
+        if (!line.empty()) {
+            strochka.push_back(line);
+        }
     }
 
-    cout << "lines read: " << strochka.size() << endl;
+    cout << "total lines in the file: " << totalLines << endl;
+    cout << "Non-empty lines saved: " << strochka.size() << endl;
     inputFile.close();
     return strochka;
 }
