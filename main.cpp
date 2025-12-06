@@ -3,11 +3,13 @@
 #include <string>
 #include <fstream>
 
+
 using namespace std;
 
 vector<string> ReadStrochka(const string& filename){
     vector<string> strochka;
-    cout << "function ReadStrochka() is not ready" << endl;
+
+    cout << "function ReadStrochka() in development" << endl;
     return strochka;
 }
 
