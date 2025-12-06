@@ -9,6 +9,8 @@ using namespace std;
 vector<string> ReadStrochka(const string& filename) {
     vector<string> strochka;
 
+    cout << "function ReadStrochka() in development" << endl;
+
     ifstream inputFile(filename);
 
     if (!inputFile.is_open()) {
@@ -29,9 +31,8 @@ vector<string> ReadStrochka(const string& filename) {
 
     inputFile.close();
 
-    // ========== бпелеммши нркюднвмши йнд ==========
-    // (сапюрэ оепед якхъмхел я MAIN!)
-    cout << "\n=== нркюдйю ReadStrochka() ===" << endl;
+
+    /*cout << "\n=== нркюдйю ReadStrochka() ===" << endl;
     cout << "file: " << filename << endl;
     cout << "total lines in the file: " << totalLines << endl;
     cout << "Non-empty lines saved: " << strochka.size() << endl;
@@ -44,8 +45,8 @@ vector<string> ReadStrochka(const string& filename) {
     } else {
         cout << "The vector is empty (the file is empty or all rows are empty)" << endl;
     }
-    cout << "================================\n" << endl;
-    // ========== йнмеж нркюднвмнцн йндю ==========
+    cout << "================================\n" << endl;*/
+
 
     return strochka;
 }
