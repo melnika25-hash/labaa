@@ -6,14 +6,13 @@
 
 using namespace std;
 
-vector<string> ReadStrochka(const string& filename){
+vector<string> ReadStrochka(const string& filename) {
     vector<string> strochka;
 
-    cout << "function ReadStrochka() in development" << endl;
     ifstream inputFile(filename);
 
     if (!inputFile.is_open()) {
-        cout << "Error" << filename << endl;
+        cout << "error" << filename << endl;
         return strochka;
     }
 
@@ -28,9 +27,26 @@ vector<string> ReadStrochka(const string& filename){
         }
     }
 
+    inputFile.close();
+
+    // ========== бпелеммши нркюднвмши йнд ==========
+    // (сапюрэ оепед якхъмхел я MAIN!)
+    cout << "\n=== нркюдйю ReadStrochka() ===" << endl;
+    cout << "file: " << filename << endl;
     cout << "total lines in the file: " << totalLines << endl;
     cout << "Non-empty lines saved: " << strochka.size() << endl;
-    inputFile.close();
+
+    if (!strochka.empty()) {
+        cout << "vector content:" << endl;
+        for (size_t i = 0; i < strochka.size(); ++i) {
+            cout << "  [" << i << "] \"" << strochka[i] << "\"" << endl;
+        }
+    } else {
+        cout << "The vector is empty (the file is empty or all rows are empty)" << endl;
+    }
+    cout << "================================\n" << endl;
+    // ========== йнмеж нркюднвмнцн йндю ==========
+
     return strochka;
 }
 
