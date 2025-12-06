@@ -10,6 +10,15 @@ vector<string> ReadStrochka(const string& filename){
     vector<string> strochka;
 
     cout << "function ReadStrochka() in development" << endl;
+    ifstream inputFile(filename);
+
+    if (!inputFile.is_open()) {
+        cout << "Error" << filename << endl;
+        return strochka;
+    }
+
+    cout << "file is open" << endl;
+    inputFile.close();
     return strochka;
 }
 
