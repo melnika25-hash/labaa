@@ -17,7 +17,12 @@ vector<string> ReadStrochka(const string& filename){
         return strochka;
     }
 
-    cout << "file is open" << endl;
+    string line;
+    while (getline(inputFile, line)) {
+        strochka.push_back(line);
+    }
+
+    cout << "lines read: " << strochka.size() << endl;
     inputFile.close();
     return strochka;
 }
