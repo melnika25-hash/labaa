@@ -13,14 +13,16 @@ vector<string> ReadStrochka(const string& filename){
 
 void PrintStrochka(const vector<string>& strochka){
     if (strochka.empty()) {
-        cout << "Нет строк для вывода" << endl;
+        cout << "Файл пуст или не найден" << endl;
         return;
     }
 
-    cout << "Строки из файла (" << strochka.size() << " шт.):" << endl;
+    cout << "=== Содержимое файла ===" << endl;
     for (int i = 0; i < strochka.size(); i++) {
-        cout << i+1 << ". " << strochka[i] << endl;
+        cout << "Строка " << i+1 << ": " << strochka[i] << endl;
     }
+    cout << "========================" << endl;
+
 }
 
 void StrochkaOnFile(const vector<string>& strochka, const string& filename){
@@ -35,17 +37,6 @@ int main()
     string outputFilename = "output.txt";
 
     cout << "start program" << endl;
-
-    // ТЕСТОВЫЕ ДАННЫЕ (временно)
-    vector<string> testData;
-    testData.push_back("Первая строка");
-    testData.push_back("Вторая строка");
-    testData.push_back("Третья строка");
-
-    cout << "Тестируем функцию вывода:" << endl;
-    PrintStrochka(testData);
-    cout << "Тест завершен" << endl;
-    // КОНЕЦ ТЕСТОВЫХ ДАННЫХ
 
     cout << "reading from file" << endl;
     vector<string> strochka = ReadStrochka(inputFilename);
