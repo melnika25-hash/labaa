@@ -21,8 +21,11 @@ void StrochkaOnFile(const vector<string>& Strochka, const string& filename) {
         cout << "Ошибка открытия файла " << filename << " для записи" << endl;
         return;
     }
+    cout <<"Запись строк в файл"<<endl;
 
-    cout << "Функция записи в файл в разработке..." << endl;
+    for (const auto& line : Strochka) {
+        file << line << endl;
+    }
 
     file.close();
     cout << "Файл " << filename << " успешно закрыт" << endl;
