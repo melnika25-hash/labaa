@@ -12,7 +12,12 @@ vector<string> ReadStrochka(const string& filename){
 }
 
 void PrintStrochka(const vector<string>& strochka){
-    cout << "Строки из файла:" << endl;
+    if (strochka.empty()) {
+        cout << "Нет строк для вывода" << endl;
+        return;
+    }
+
+    cout << "Строки из файла (" << strochka.size() << " шт.):" << endl;
     for (int i = 0; i < strochka.size(); i++) {
         cout << i+1 << ". " << strochka[i] << endl;
     }
