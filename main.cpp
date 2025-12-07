@@ -36,6 +36,17 @@ int main()
 
     cout << "start program" << endl;
 
+    // ТЕСТОВЫЕ ДАННЫЕ (временно)
+    vector<string> testData;
+    testData.push_back("Первая строка");
+    testData.push_back("Вторая строка");
+    testData.push_back("Третья строка");
+
+    cout << "Тестируем функцию вывода:" << endl;
+    PrintStrochka(testData);
+    cout << "Тест завершен" << endl;
+    // КОНЕЦ ТЕСТОВЫХ ДАННЫХ
+
     cout << "reading from file" << endl;
     vector<string> strochka = ReadStrochka(inputFilename);
 
