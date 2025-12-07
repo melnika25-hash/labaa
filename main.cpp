@@ -12,9 +12,9 @@ vector<string> ReadStrochka(const string& filename){
 }
 
 void PrintStrochka(const vector<string>& strochka){
-    cout << "function PrintStrochka() is not ready" << endl;
-     for (int i = 0; i < strochka.size(); i++) {
-        cout << strochka[i] << endl;
+    cout << "Строки из файла:" << endl;
+    for (int i = 0; i < strochka.size(); i++) {
+        cout << i+1 << ". " << strochka[i] << endl;
     }
 }
 
