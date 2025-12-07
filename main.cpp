@@ -13,6 +13,9 @@ vector<string> ReadStrochka(const string& filename){
 
 void PrintStrochka(const vector<string>& strochka){
     cout << "function PrintStrochka() is not ready" << endl;
+     for (int i = 0; i < strochka.size(); i++) {
+        cout << strochka[i] << endl;
+    }
 }
 
 void StrochkaOnFile(const vector<string>& strochka, const string& filename){
