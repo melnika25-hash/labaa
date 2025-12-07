@@ -15,8 +15,17 @@ void PrintStrochka(const vector<string>& strochka){
     cout << "function PrintStrochka() is not ready" << endl;
 }
 
-void StrochkaOnFile(const vector<string>& strochka, const string& filename){
-    cout << "function StrochkaInFile() is not ready" << endl;
+void StrochkaOnFile(const vector<string>& Strochka, const string& filename) {
+    ofstream file(filename);
+    if (!file.is_open()) {
+        cout << "Ошибка открытия файла " << filename << " для записи" << endl;
+        return;
+    }
+
+    cout << "Функция записи в файл в разработке..." << endl;
+
+    file.close();
+    cout << "Файл " << filename << " успешно закрыт" << endl;
 }
 
 int main()
