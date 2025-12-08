@@ -52,7 +52,17 @@ vector<string> ReadStrochka(const string& filename) {
 }
 
 void PrintStrochka(const vector<string>& strochka){
-    cout << "function PrintStrochka() is not ready" << endl;
+    if (strochka.empty()) {
+        cout << "Файл пуст или не найден" << endl;
+        return;
+    }
+
+    cout << "=== Содержимое файла ===" << endl;
+    for (int i = 0; i < strochka.size(); i++) {
+        cout << "Строка " << i+1 << ": " << strochka[i] << endl;
+    }
+    cout << "========================" << endl;
+
 }
 
 void StrochkaOnFile(const vector<string>& strochka, const string& filename){
